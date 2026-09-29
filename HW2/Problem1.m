@@ -4,7 +4,7 @@ clear;
 
 
 % Problem 1-1
-Dataset_1 = pop_loadset('filename','S02_Sess05.set','filepath','C:\\Users\\percy\\OneDrive\\桌面\\大學資料\\3上\\BCI\\HW2\\data\\');
+Dataset_1 = pop_loadset('filename','S02_Sess05.set','filepath','./data/');
 
 
 %% Plot 2D channel location map
@@ -19,9 +19,9 @@ Dataset_1 = pop_runica(Dataset_1, 'icatype', 'runica', 'extended',1,'rndreset','
 t = toc;
 disp(['ICA computation time: ' num2str(t) ' seconds']);
 
-Dataset_1 = pop_saveset( Dataset_1, 'filename','problem1_AFTER_ICA.set','filepath','C:\\Users\\percy\\OneDrive\\桌面\\大學資料\\3上\\BCI\\HW2\\data\\');
+Dataset_1 = pop_saveset( Dataset_1, 'filename','problem1_AFTER_ICA.set','filepath','./data/');
 
-Dataset_1 = pop_loadset('filename','problem1_AFTER_ICA.set','filepath','C:\\Users\\percy\\OneDrive\\桌面\\大學資料\\3上\\BCI\\HW2\\data\\');
+Dataset_1 = pop_loadset('filename','problem1_AFTER_ICA.set','filepath','./data/');
 
 %% Plot component maps in 2D.
 
@@ -64,7 +64,7 @@ eegplot(Dataset_1_after.data,                     ...
 % Problem 1-2
 
 % eye-open
-data = readtable('C:\\Users\\percy\\OneDrive\\桌面\\大學資料\\3上\\BCI\\HW2\\data\\eye-open.csv');
+data = readtable('./data/');
 
 time = data{ 12:end , 1};
 EEG_data = data{ 12:end, 3:10};
@@ -78,14 +78,14 @@ EEG = pop_importdata(           ...
     'nbchan',8   ...
 );
 
-EEG = pop_chanedit(EEG, 'load','C:\\Users\\percy\\OneDrive\\桌面\\大學資料\\3上\\BCI\\HW2\\data\\HW2_dataset_2_loc.ced');
+EEG = pop_chanedit(EEG, 'load','./data/');
 
-pop_saveset( EEG, 'filename','Dataset_2_eye_open.set','filepath','C:\\Users\\percy\\OneDrive\\桌面\\大學資料\\3上\\BCI\\HW2\\data\\');
+pop_saveset( EEG, 'filename','Dataset_2_eye_open.set','filepath','./data/');
 
 
 % eye-closed
 
-data = readtable('C:\\Users\\percy\\OneDrive\\桌面\\大學資料\\3上\\BCI\\HW2\\data\\eye-closed.csv');
+data = readtable('./data/');
 
 time = data{ 12:end , 1};
 EEG_data = data{ 12:end, 3:10};
@@ -99,14 +99,14 @@ EEG = pop_importdata(           ...
     'nbchan',8   ...
 );
 
-EEG = pop_chanedit(EEG, 'load','C:\\Users\\percy\\OneDrive\\桌面\\大學資料\\3上\\BCI\\HW2\\data\\HW2_dataset_2_loc.ced');
+EEG = pop_chanedit(EEG, 'load','./data/');
 
-pop_saveset( EEG, 'filename','Dataset_2_eye_closed.set','filepath','C:\\Users\\percy\\OneDrive\\桌面\\大學資料\\3上\\BCI\\HW2\\data\\');
+pop_saveset( EEG, 'filename','Dataset_2_eye_closed.set','filepath','./data/');
 
 
 
-Dataset_2_eye_open = pop_loadset('filename','Dataset_2_eye_open.set','filepath','C:\Users\percy\OneDrive\桌面\大學資料\3上\BCI\HW2\data');
-Dataset_2_eye_closed = pop_loadset('filename','Dataset_2_eye_closed.set','filepath','C:\Users\percy\OneDrive\桌面\大學資料\3上\BCI\HW2\data');
+Dataset_2_eye_open = pop_loadset('filename','Dataset_2_eye_open.set','filepath','./data/');
+Dataset_2_eye_closed = pop_loadset('filename','Dataset_2_eye_closed.set','filepath','./data/');
 
 
 choose_channel = [1,2,5,6];

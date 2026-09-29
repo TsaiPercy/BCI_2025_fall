@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+
+# 課程提供的資料集（不公開）
+HW2/data/
+HW3/data/

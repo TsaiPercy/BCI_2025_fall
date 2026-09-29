@@ -4,7 +4,7 @@ clear;
 
 
 % Problem 2
-Dataset_1 = pop_loadset('filename','S02_Sess05.set','filepath','C:\\Users\\percy\\OneDrive\\桌面\\大學資料\\3上\\BCI\\HW2\\data\\');
+Dataset_1 = pop_loadset('filename','S02_Sess05.set','filepath','./data/');
 
 
 %% Plot 2D channel location map
@@ -24,9 +24,9 @@ t = toc;
 disp(['ICA computation time: ' num2str(t) ' seconds']);
 
 
-Dataset_1 = pop_saveset( Dataset_1, 'filename','problem2_AFTER_ICA.set','filepath','C:\\Users\\percy\\OneDrive\\桌面\\大學資料\\3上\\BCI\\HW2\\data\\');
+Dataset_1 = pop_saveset( Dataset_1, 'filename','problem2_AFTER_ICA.set','filepath','./data/');
 
-Dataset_1 = pop_loadset('filename','problem2_AFTER_ICA.set','filepath','C:\\Users\\percy\\OneDrive\\桌面\\大學資料\\3上\\BCI\\HW2\\data\\');
+Dataset_1 = pop_loadset('filename','problem2_AFTER_ICA.set','filepath','./data/');
 
 %% Plot component maps in 2D.
 

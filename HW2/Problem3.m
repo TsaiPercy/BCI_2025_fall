@@ -3,7 +3,7 @@ clear;
 
 
 % Problem 3
-Dataset_1 = pop_loadset('filename','S02_Sess05.set','filepath','C:\\Users\\percy\\OneDrive\\桌面\\大學資料\\3上\\BCI\\HW2\\data\\');
+Dataset_1 = pop_loadset('filename','S02_Sess05.set','filepath','./data/');
 
 %% 
 %{
@@ -28,9 +28,9 @@ C = pop_runica(C, 'icatype', 'runica', 'extended',1,'rndreset','no','interrupt',
 C = pop_iclabel(C, 'default');
 pop_selectcomps(C, [1:56] );
 
-C = pop_saveset( C, 'filename','problem3_AFTER_ICA_C.set','filepath','C:\\Users\\percy\\OneDrive\\桌面\\大學資料\\3上\\BCI\\HW2\\data\\');
+C = pop_saveset( C, 'filename','problem3_AFTER_ICA_C.set','filepath','./data/');
 
-C = pop_loadset('filename','problem3_AFTER_ICA_C.set','filepath','C:\\Users\\percy\\OneDrive\\桌面\\大學資料\\3上\\BCI\\HW2\\data\\');
+C = pop_loadset('filename','problem3_AFTER_ICA_C.set','filepath','./data/');
 
 C = pop_subcomp(C, [1 2 4 5 8 11 13 14 16 22 23 25 26 28 30 38 39 40 42 46 48 50 55], 0);
 
@@ -43,9 +43,9 @@ D = pop_iclabel(D, 'default');
 pop_selectcomps(D, [1:56] );
 
 
-D = pop_saveset( D, 'filename','problem3_AFTER_ICA_D.set','filepath','C:\\Users\\percy\\OneDrive\\桌面\\大學資料\\3上\\BCI\\HW2\\data\\');
+D = pop_saveset( D, 'filename','problem3_AFTER_ICA_D.set','filepath','./data/');
 
-D = pop_loadset('filename','problem3_AFTER_ICA_D.set','filepath','C:\\Users\\percy\\OneDrive\\桌面\\大學資料\\3上\\BCI\\HW2\\data\\');
+D = pop_loadset('filename','problem3_AFTER_ICA_D.set','filepath','./data/');
 
 D = pop_subcomp(D, [1 6 8 10 12 14 16 17 18 19 21 23 24 26 27 31 32 33 34 37 43 44 49 51 56], 0);
 
